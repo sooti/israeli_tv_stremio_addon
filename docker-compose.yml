@@ -1,0 +1,10 @@
+services:
+  israeli-tv:
+    build: .
+    ports:
+      - "7000:7000"
+    environment:
+      - PUBLIC_URL=https://tv.sooti.info
+      - HOST=0.0.0.0
+      - PORT=7000
+    restart: unless-stopped

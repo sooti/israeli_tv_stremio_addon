@@ -1,0 +1,17 @@
+{
+  "name": "stremio-israeli-tv",
+  "version": "1.0.0",
+  "description": "Stremio addon for Israeli public TV channels",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:e2e": "node test/e2e.js",
+    "check:streams": "node scripts/check-streams.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.2.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
